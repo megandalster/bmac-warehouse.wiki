@@ -4,7 +4,7 @@ Instructors or developers who are interested in adapting BMAC-Warehouse for a di
 1. [Code base](https://github.com/megandalster/bmac-warehouse)
 1. ["Sandbox" database](https://drive.google.com/file/d/0B89idqv1KuSVRUdvZjNOUmV5QzQ/view)
 1. [Course syllabus](https://drive.google.com/file/d/1oYzjRgtgm0kx16lcxcwmnqyWSZ2ypZgG/view)
-1. Weekly assignments
+1. [Weekly assignments](https://drive.google.com/drive/folders/0B89idqv1KuSVdUl5ZF9UcjdJLVU)
 1. Mini-Lectures
 1. Final class presentation
 1. Student evaluations
