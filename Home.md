@@ -1,11 +1,11 @@
-Instructors and developers who are interested in adapting BMAC-Warehouse for a different application may freely download and use any of the following resources as a starting point:
+Instructors who are interested in adapting BMAC-Warehouse for a different client and application may freely download and use any of the following resources as a starting point:
 
 1. Design document
 1. Code base
 1. “Sandbox” database
 1. Course syllabus
 1. Weekly assignments
-1. Mini-Lectures
+1. [Mini-lectures](https://drive.google.com/drive/folders/0B89idqv1KuSVdUQxVlZ0aEJwcFk)
 1. Final class presentation
 1. Student evaluations
 
