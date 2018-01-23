@@ -3,7 +3,7 @@ Instructors who are interested in adapting BMAC-Warehouse for a different client
 1. Design document
 1. Code base
 1. “Sandbox” database
-1. Course syllabus
+1. [Syllabus](https://drive.google.com/file/d/1oYzjRgtgm0kx16lcxcwmnqyWSZ2ypZgG/view)
 1. [Assignments](https://drive.google.com/drive/folders/0B89idqv1KuSVdUl5ZF9UcjdJLVU)
 1. [Mini-lectures](https://drive.google.com/drive/folders/0B89idqv1KuSVdUQxVlZ0aEJwcFk)
 1. [Final class presentation](https://drive.google.com/file/d/0B89idqv1KuSVNW5CTVR5dzNsbE0/view)
