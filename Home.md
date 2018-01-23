@@ -1,7 +1,7 @@
 Instructors who are interested in adapting BMAC-Warehouse for a different client and application may freely download and use any of the following resources as a starting point:
 
 1. Design document
-1. Code base
+1. [Source code](https://github.com/megandalster/bmac-warehouse)
 1. ["Sandbox" database](https://drive.google.com/file/d/0B89idqv1KuSVRUdvZjNOUmV5QzQ/view)
 1. [Syllabus](https://drive.google.com/file/d/1oYzjRgtgm0kx16lcxcwmnqyWSZ2ypZgG/view)
 1. [Assignments](https://drive.google.com/drive/folders/0B89idqv1KuSVdUl5ZF9UcjdJLVU)
