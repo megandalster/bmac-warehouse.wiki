@@ -1,7 +1,7 @@
 Instructors or developers who are interested in adapting BMAC-Warehouse for a different non-profit application may freely download and use any of the following resources as a starting point:
 
 1. [Design Document](https://docs.google.com/document/d/1ffhEiNDJuRV1b0pxssX8WTAgkp5AJpgTRcK4aNhe5z0/edit)
-1. Code base
+1. [Code base](https://github.com/megandalster/bmac-warehouse)
 1. “Sandbox” database
 1. Course syllabus
 1. Weekly assignments
