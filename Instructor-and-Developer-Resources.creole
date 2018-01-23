@@ -1,0 +1,12 @@
+Instructors and developers who are interested in adapting BMAC-Warehouse for a different application may freely download and use any of the following resources as a starting point:
+
+# Design document
+# Code base
+# “Sandbox” database
+# Course syllabus
+# Weekly assignments
+# Mini-Lectures
+# Final class presentation
+# Student evaluations
+
+These resources are all licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License. The Code base is licensed under a GPL license.
