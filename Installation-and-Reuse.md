@@ -1,15 +1,28 @@
 BMAC-Warehouse is a web-based application that provides food inventory and delivery support
 for BMAC, a food distribution non-profit in Walla Walla, Washington.
 
-Installation: BMAC-Warehouse runs on an Apache/MySQL/PHP server.  To install a demo version, visit the
-project Wiki at https://github.com/megandalster/bmac-warehouse/wiki.  The live version runs on
-the BMAC web site at https://warehouse.bmacww.org/
+Installation: BMAC-Warehouse runs on an Apache/MySQL/PHP server.  To install it, 
 
-For more details on using BMAC-Warehouse as a project for a CO-FOSS course, visit this site:
- https://github.com/megandalster/bmac-warehouse/wiki/Project-Resources
+1. Download the [Demo Version](https://drive.google.com/drive/folders/0B89idqv1KuSVRUJjQUUxREZvcWM?usp=sharing), which has 2 files: bmac-warehouse.zip and bmacwarehousedb.sql
+1. create a MySQL database "bmacwarehousedb" on your server's localhost with database, user, and password 
+ = "bmacwarehousedb"
+1. Import the file "bmacwarehousedb.sql" from your downloaded Demo Version into the 
+database bmacwarehousedb.
+1. Uncompress the file "bmac-warehouse.zip" into the root directory of your server's localhost.
+1. Point your browser to the file bmac-warehouse/index.php in the root directory.  You should see the BMAC Warehouse login screen.  
+1. Login with Admin1234567890 (same password) to get full administrative access to BMAC-Warehouse on your server.
+
+Usage: BMAC-Warehouse can run stand-alone on a LAMP server or it can be embedded inside an iframe
+in a browser, which provides easy access for your users.  An example of such an embedding is
+shown at https://npfi.org/homebase-demo/.
 
 Credits: BMAC-Warehouse was developed in 2015 by Moustafa El Badry, Noah Jensen, Dylan Martin, Luis 
 Munguia Orta, David Quennoz, and Allen Tucker.  Since then, it has been significantly upgraded 
 and is currently maintained by NPFI (https://npfi.org).
 
 License: GNU General Public License v3.0 (https://www.gnu.org/licenses/gpl.txt)
+
+For more details on using BMAC-Warehouse as a project in a CO-FOSS course, visit the project Wiki
+ (https://github.com/megandalster/bmac-warehouse/wiki/Project-Resources).
+
+For any questions, please contact [Allen Tucker](mailto:allen@npfi.org).
