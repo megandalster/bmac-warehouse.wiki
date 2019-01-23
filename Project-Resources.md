@@ -7,5 +7,6 @@ Instructors who are interested in adapting BMAC-Warehouse for a different course
 1. [Mini-lectures](https://drive.google.com/drive/folders/0B89idqv1KuSVdUQxVlZ0aEJwcFk)
 1. [Final student presentation](https://drive.google.com/file/d/0B89idqv1KuSVNW5CTVR5dzNsbE0/view)
 1. [Student course evaluation](https://drive.google.com/file/d/0B89idqv1KuSVMjNsRHFKaGN6RXM/view)
+1. [Installation and Reuse](https://github.com/megandalster/bmac-warehouse/wiki/installation-and-reuse/)
 
 These resources are all licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License. The Code base is licensed under a GPL license.
