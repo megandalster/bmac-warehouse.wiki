@@ -8,7 +8,7 @@ Installation: BMAC-Warehouse runs on an Apache/MySQL/PHP server.  To install it,
  = "bmacwarehousedb"
 1. Import the file "bmacwarehousedb.sql" from your downloaded Demo Version into the 
 database bmacwarehousedb.
-1. Uncompress the file "bmac-warehouse.zip" into the root directory of your server's localhost.
+1. Uncompress the file "bmac-warehouse.zip" and move it to the root directory of your server's localhost.
 1. Point your browser to the file bmac-warehouse/index.php in the root directory.  You should see the BMAC Warehouse login screen.  
 1. Login with Admin1234567890 (same password) to get full administrative access to BMAC-Warehouse on your server.
 
