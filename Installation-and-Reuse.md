@@ -4,7 +4,7 @@ for BMAC, a food distribution non-profit in Walla Walla, Washington.
 Installation: BMAC-Warehouse runs on an Apache/MySQL/PHP server.  To install it, 
 
 1. Download [BMAC Warehouse Demo](https://drive.google.com/drive/folders/1ycMzzKwT40F3vcCcU2hx2ingBjgAz5zQ?usp=sharing), which has 2 files: bmac-warehouse.zip and bmacwarehousedb.sql
-1. create a MySQL database "bmacwarehousedb" on your server's localhost with database, user, and password 
+1. create a MySQL database "bmacwarehousedb" on your server's localhost with user and password 
  = "bmacwarehousedb"
 1. Import the file "bmacwarehousedb.sql" from your downloaded Demo Version into the 
 database bmacwarehousedb.
