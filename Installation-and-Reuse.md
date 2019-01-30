@@ -1,7 +1,7 @@
 BMAC-Warehouse is a web-based application that provides food inventory and delivery support
 for BMAC, a food distribution non-profit in Walla Walla, Washington.
 
-Installation: BMAC-Warehouse runs on an Apache/MySQL/PHP server.  To install it, 
+Installation: BMAC-Warehouse runs on an Apache/MySQL/PHP server with the PDO extension activated.  To install it, 
 
 1. Download [BMAC Warehouse Demo](https://drive.google.com/drive/folders/1ycMzzKwT40F3vcCcU2hx2ingBjgAz5zQ?usp=sharing), which has 2 files: bmac-warehouse.zip and bmacwarehousedb.sql
 1. create a MySQL database "bmacwarehousedb" on your server's localhost with user and password 
