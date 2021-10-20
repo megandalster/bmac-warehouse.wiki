@@ -16,9 +16,9 @@ Usage: BMAC-Warehouse can run stand-alone on a LAMP server or it can be embedded
 in a browser, which provides easy access for your users.  An example of such an embedding is
 shown at https://npfi.org/homebase-demo/.
 
-Credits: BMAC-Warehouse was developed in 2015 by Moustafa El Badry, Noah Jensen, Dylan Martin, Luis 
-Munguia Orta, David Quennoz, and Allen Tucker.  Since then, it has been significantly upgraded 
-and is currently maintained by NPFI (https://npfi.org).
+Credits: BMAC-Warehouse was developed at Whitman College in 2015 by Moustafa El Badry, Noah Jensen, Dylan Martin, Luis 
+Munguia Orta, David Quennoz, and Allen Tucker.  Since then, it has been significantly upgraded by another 
+Whitman College student team using a different development platform.
 
 License: GNU General Public License v3.0 (https://www.gnu.org/licenses/gpl.txt)
 
